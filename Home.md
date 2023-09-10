@@ -20,6 +20,3 @@
 |3| [08/14](https://github.com/rbgus2002/CaArt/wiki/0814_scrum) | [08/15](https://github.com/rbgus2002/CaArt/wiki/0814_scrum) | [08/16](https://github.com/rbgus2002/CaArt/wiki/0816_scrum) | [08/17](https://github.com/rbgus2002/CaArt/wiki/0817_scrum) | [08/18](https://github.com/rbgus2002/CaArt/wiki/0818_scrum) |
 |4| [08/21](https://github.com/rbgus2002/CaArt/wiki/0821_scrum) | [08/22](https://github.com/rbgus2002/CaArt/wiki/0822_scrum) | [08/23](https://github.com/rbgus2002/CaArt/wiki/0823_scrum) | [08/24](https://github.com/rbgus2002/CaArt/wiki/0824_scrum) | [08/25](https://github.com/rbgus2002/CaArt/wiki/0825_scrum) |
 |5| [08/28](https://github.com/rbgus2002/CaArt/wiki/0828_scrum) | [08/29](https://github.com/rbgus2002/CaArt/wiki/0829_scrum) | [08/30](https://github.com/rbgus2002/CaArt/wiki/0830_scrum) | [08/31](https://github.com/rbgus2002/CaArt/wiki/0831_scrum) | [09/01](https://github.com/rbgus2002/CaArt/wiki/0901_scrum) |
-
-
-https://github.com/rbgus2002/CaArt/wiki/0804_scrum
